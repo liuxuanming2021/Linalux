@@ -4,6 +4,7 @@ Minecraft 1.16.5 纯净粘液生存服务器 **Linalux** 的官方网站。纯�
 没有构建步骤、没有第三方依赖，把整个目录丢到任何静态托管（GitHub Pages、Cloudflare Pages、
 Nginx、OSS）即可访问。
 
+- 官网：<https://nalxer.top/>（GitHub Pages，仓库 [liuxuanming2021/Linalux](https://github.com/liuxuanming2021/Linalux)）
 - 服务器地址：`Linalux.nalxer.top`
 - QQ 群：`755616372`
 - 服主：`Linux582021`
@@ -65,17 +66,25 @@ python -m http.server 8899 --bind 127.0.0.1
 直接双击 `index.html` 也能看，但「复制地址」在 `file://` 下会退化到兼容方案，
 在线状态查询不会发起（只有 `http(s)` 才查）。
 
-## 部署
+## 部署（当前方案：GitHub Pages）
 
-- **GitHub Pages**：把本目录内容推到 `gh-pages` 分支或仓库根目录，Settings → Pages 选择分支即可；
-  `.nojekyll` 已就位（`download/` 里的安装包会一起发布，单个文件远小于 Pages 的 100 MB 上限）。
-  想用 `linux.nalxer.top` 这类自定义域名，在仓库加一个 `CNAME` 文件写入域名，再把 DNS 指向
-  `<用户名>.github.io`，最后在 Settings → Pages → Custom domain 保存并勾选 Enforce HTTPS。
-- **Cloudflare Pages / Vercel**：构建命令留空，输出目录填本目录。
-- **自有服务器**：把目录放到 Nginx 的 `root`，无需 rewrite（全部是静态文件，页面间用相对链接）。
+站点已经发布在 **<https://nalxer.top/>**：
+
+- 仓库：`liuxuanming2021/Linalux`，`main` 分支根目录，`.nojekyll` 已就位；
+- 自定义域名：仓库根目录 `CNAME` 内容为 `nalxer.top`，Pages 里设置为该域名并开启 Enforce HTTPS；
+- DNS（域名商处）：
+  - `@` → A `185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153`
+  - `www` → CNAME `liuxuanming2021.github.io`
+  - 可选 AAAA → `2606:50c0:8000::153`、`2606:50c0:8001::153`、`2606:50c0:8002::153`、`2606:50c0:8003::153`
+
+改完推 `main` 即自动构建（Actions 里的 `pages build and deployment` 跑完约 30~60 秒）。
+`download/` 里的安装包会一起发布，单文件远小于 Pages 的 100 MB 上限。
+
+其它托管也行：Cloudflare Pages / Vercel 构建命令留空、输出目录填本目录；自有服务器把目录丢到
+Nginx 的 `root`（全是静态文件，页面间用相对链接）。
 
 上线后建议自测：首页三个断点（桌面 / 平板 / 手机）、复制按钮 toast、导航锚点、
-`rules.html` 目录高亮、`sponsor.html` 收款码能否长按识别。
+`rules.html` 手机端顶栏下方的横向目录条、`sponsor.html` 收款码能否长按识别。
 
 ## 说明
 
