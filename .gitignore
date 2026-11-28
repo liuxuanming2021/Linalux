@@ -1,0 +1,6 @@
+# 本地/交付产物，不进仓库
+LinaluxWeb.zip
+*.bak
+*.bak-*
+Thumbs.db
+.DS_Store

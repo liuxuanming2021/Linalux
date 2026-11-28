@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#4fc3f1">
+<meta name="description" content="Linalux 服务器玩家行为规范：作弊、炸服、漏洞、RMT、圈地与偷窃、PVP、红石与假人限制、股市与债务、群聊规范、申诉与惩罚梯度。">
+<title>玩家行为规范 · Linalux</title>
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/server-icon.png">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Linalux 首页">
+      <img class="brand-mark" src="assets/img/server-icon.png" width="36" height="36" alt="">
+      <span class="brand-name">LINAL<span>UX</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="index.html#features">特色</a>
+      <a href="index.html#gameplay">玩法</a>
+      <a href="download.html">下载 App</a>
+      <a href="index.html#join">加入</a>
+      <a href="rules.html" class="is-active" aria-current="page">规则</a>
+      <a href="sponsor.html">赞助</a>
+      <a href="index.html#community">社区</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="index.html#join">开始游玩</a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav">☰</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="wrap">
+    <div class="page-hero">
+      <div class="crumb"><a href="index.html">首页</a> / 玩家行为规范</div>
+      <h1>Linalux 服务器玩家行为规范</h1>
+      <p>
+        本服主打 <strong>1.16.5 纯净粘液生存</strong>，并搭载深度自研插件生态与双端 App。
+        为了维护绝对公平的游戏环境，请所有玩家仔细阅读并遵守以下规范。
+      </p>
+      <div class="rule-meta">
+        <span class="chip">📜 总则 · 7 章</span>
+        <span class="chip">⚖️ 最终解释权归服主 <b>Linux582021</b> 所有</span>
+        <span class="chip">🗓️ 长期有效</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap rules-layout">
+
+    <!-- 目录 -->
+    <aside class="toc" aria-label="规则目录">
+      <div class="toc-title">目录</div>
+      <a href="#general" class="is-current"><span class="num">01</span>总则</a>
+      <a href="#forbidden"><span class="num">02</span>绝对禁止</a>
+      <a href="#survival"><span class="num">03</span>生存与建筑</a>
+      <a href="#performance"><span class="num">04</span>性能与机制</a>
+      <a href="#economy"><span class="num">05</span>经济与金融</a>
+      <a href="#social"><span class="num">06</span>群聊与社交</a>
+      <a href="#admin"><span class="num">07</span>管理与申诉</a>
+    </aside>
+
+    <div class="rules-main">
+
+      <!-- 1 总则 -->
+      <section class="rule-section" id="general">
+        <h2><span class="no">01</span>总则</h2>
+        <p class="lead">适用范围与基本原则</p>
+        <p>
+          本服主打 <strong>Minecraft 1.16.5 纯净粘液生存</strong>，搭载深度自研插件生态与双端 App。
+          进入服务器、使用 App 服务或加入官方群聊，即视为已阅读并同意本规范。
+        </p>
+        <p>
+          本规范的<strong>最终解释权归服主 Linux582021 所有</strong>。规范将根据服务器实际运营情况更新，
+          更新后的内容自发布起生效。
+        </p>
+        <span class="warn">
+          ⚠️ 所有处罚均以插件后台日志、方块回溯或截图录屏为依据；不看“感觉”，只看证据。
+        </span>
+      </section>
+
+      <!-- 2 绝对禁止 -->
+      <section class="rule-section" id="forbidden">
+        <h2><span class="no">02</span>绝对禁止</h2>
+        <p class="lead">触碰即重罚，不接受“不知道规则”作为理由</p>
+
+        <h3>1. 严禁使用任何作弊软件</h3>
+        <p>包括但不限于：外挂飞行、杀戮光环（KillAura）、连点器、自动挖矿 / 自动寻路脚本。</p>
+        <p class="ok">✅ <strong>矿透、伽马</strong>不在此列，允许使用。</p>
+
+        <h3>2. 严禁恶意炸服 / 攻击服务器</h3>
+        <p>
+          包括利用发包工具、DDoS 攻击、恶意制造无限循环导致主线程崩溃（TPS 骤降）等行为。
+          服务器已部署反崩服防护，异常发包会被实时记录并踢出。
+        </p>
+
+        <h3>3. 严禁利用系统 / 插件漏洞（Bug）</h3>
+        <ul>
+          <li>禁止恶意刷珍贵物品、刷金币、利用跨版本漏洞复制装备。</li>
+          <li>发现 Bug 请私聊服主，视 Bug 严重性给予<strong>金币奖励</strong>。</li>
+          <li>恶意利用 Bug 者<strong>直接封禁并清空资产</strong>。</li>
+        </ul>
+
+        <h3>4. 严禁现实金钱交易（RMT）</h3>
+        <p>禁止用人民币向其他玩家购买游戏内物资、金币。点券仅限通过官方途径（赞助）获取。</p>
+      </section>
+
+      <!-- 3 生存与建筑 -->
+      <section class="rule-section" id="survival">
+        <h2><span class="no">03</span>生存与建筑</h2>
+        <p class="lead">保护好自己，也尊重别人建起来的一切</p>
+
+        <h3>1. 圈地与财产保护</h3>
+        <ul>
+          <li>本服采用领地系统，<strong>请务必在建造前圈地</strong>。</li>
+          <li>未圈地的建筑被破坏、箱子被偷，管理组仅协助查回溯，<strong>不承担赔偿责任</strong>。</li>
+          <li>严禁偷窃：未经允许拿取他人领地内物品视为偷窃，查实后<strong>需双倍赔偿并处以封禁</strong>。</li>
+        </ul>
+
+        <h3>2. 建筑与破坏</h3>
+        <ul>
+          <li>严禁在他人建筑旁恶意搭建“丑东西”恶心人。</li>
+          <li>严禁恶意破坏他人红石机器、农田、刷怪塔。</li>
+        </ul>
+
+        <h3>3. PVP（玩家对战）</h3>
+        <ul>
+          <li>默认<strong>非 PVP</strong> 状态。未经对方同意，禁止强行击杀（追杀、蹲点、守尸）。</li>
+          <li>进入特定 PVP 区域或双方约架，则后果自负。</li>
+          <li>严禁在 PVP 中利用外挂或使用恶意手段。</li>
+        </ul>
+      </section>
+
+      <!-- 4 性能与机制 -->
+      <section class="rule-section" id="performance">
+        <h2><span class="no">04</span>服务器性能与机制</h2>
+        <p class="lead">一个人卡服，全服买单 —— 所以这部分规则最严格</p>
+
+        <h3>1. 红石与机器限制</h3>
+        <ul>
+          <li>严禁建造高频红石（如无延迟脉冲）、大规模实体挤压机器、无限水流 / 岩浆卡服机。</li>
+          <li>
+            刷怪塔：允许建造常规刷怪塔，但严禁恶意利用假人或机制导致全服 Mob Cap（生物上限）
+            被单区块占满。
+          </li>
+          <li>一旦管理组判定严重影响他人游戏体验或卡服，有权要求整改或直接拆除。</li>
+        </ul>
+
+        <h3>2. 假人使用规范</h3>
+        <ul>
+          <li>玩家可以通过 App 或点券购买假人额度，<strong>最高 5 个</strong>。</li>
+          <li>假人仅用于挂机加载区块、基础刷怪。</li>
+          <li>严禁使用假人进行恶意压测或卡服操作，发现违规<strong>收回假人权限</strong>。</li>
+        </ul>
+
+        <h3>3. 区块加载</h3>
+        <p>严禁恶意大面积强制加载区块导致服务器内存溢出。</p>
+      </section>
+
+      <!-- 5 经济与金融 -->
+      <section class="rule-section" id="economy">
+        <h2><span class="no">05</span>经济与金融</h2>
+        <p class="lead">股市有风险，入市需谨慎</p>
+
+        <h3>1. 股市风险自负</h3>
+        <ul>
+          <li>Linalux 交易所采用真实的市场波动与杠杆机制。</li>
+          <li>无论盈亏，均为玩家自主操作结果。</li>
+          <li>严禁因爆仓、亏损在群内刷屏、辱骂系统或骚扰任何人。</li>
+        </ul>
+
+        <h3>2. 债务清算</h3>
+        <ul>
+          <li>借款（杠杆）需支付利息。爆仓后若账户余额为负，请通过生存玩法（挖矿、打工）尽快还清。</li>
+          <li>负债期间，系统将限制其部分游戏功能及 App 交易功能。</li>
+        </ul>
+
+        <h3>3. 转账与交易</h3>
+        <p>玩家间转账、交易请仔细核对 ID。转错、被骗（非系统 Bug），管理组不予找回。</p>
+      </section>
+
+      <!-- 6 群聊与社交 -->
+      <section class="rule-section" id="social">
+        <h2><span class="no">06</span>群聊与社交</h2>
+        <p class="lead">游戏可以玩得尽兴，话要好好说</p>
+
+        <h3>1. 友善交流</h3>
+        <p>禁止人身攻击、地域歧视、涉政涉黄、恶意诅咒（包括但不限于“问候家人”）。</p>
+
+        <h3>2. 禁止刷屏</h3>
+        <p>严禁大段无意义复制粘贴、发广告、拉人进其他服务器。</p>
+
+        <h3>3. 拒绝带节奏</h3>
+        <p>对管理操作有异议，请带上截图 / 录屏私聊服主申诉，不要在群里对线。</p>
+
+        <h3>4. 尊重他人</h3>
+        <p>别人辛辛苦苦建的房子、刷的资源，你可以不玩，但别去指手画脚、恶意破坏或盗窃。</p>
+      </section>
+
+      <!-- 7 管理与申诉 -->
+      <section class="rule-section" id="admin">
+        <h2><span class="no">07</span>管理与申诉</h2>
+        <p class="lead">管理不参与游戏竞争，处罚只看证据</p>
+
+        <h3>1. 管理团队</h3>
+        <ul>
+          <li>由服主 <strong>Linux582021</strong> 及授权管理层组成。</li>
+          <li>管理组不参与游戏内资源竞争（禁止发作弊物资），只负责维护秩序。</li>
+          <li>管理账号和生存游戏账号分开。</li>
+        </ul>
+
+        <h3>2. 证据定责</h3>
+        <p>所有处罚（禁言、封禁）均需依据插件后台日志、方块回溯或截图证据。</p>
+
+        <h3>3. 申诉流程</h3>
+        <p>
+          如认为被误判，请加入 <strong>QQ 群 755616372</strong>，私聊服主 <strong>Linux582021</strong> 并附上证据。
+          申诉期间，原处罚继续生效。
+        </p>
+
+        <h3>4. 惩罚梯度</h3>
+        <table class="tier-table">
+          <thead>
+            <tr>
+              <th>等级</th>
+              <th>典型违规</th>
+              <th>处理方式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="color:#0a7ea8">轻度</td>
+              <td>刷屏、争吵</td>
+              <td>警告 → 禁言 1 小时 → 禁言 1–3 天</td>
+            </tr>
+            <tr>
+              <td style="color:#a86a00">中度</td>
+              <td>偷窃、破坏、卡服</td>
+              <td>禁玩功能 1–3 天 → 封号 7–30 天</td>
+            </tr>
+            <tr>
+              <td style="color:#b3122f">重度</td>
+              <td>外挂、炸服、恶意 Bug</td>
+              <td>直接永久封禁</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <span class="warn">
+          被处罚不等于被“针对”。所有记录都保存在插件后台日志中，可随时复核。
+        </span>
+      </section>
+
+      <p style="font-size:13px;color:var(--muted-2);margin:6px 2px 0">
+        最后更新：2026 年 · 如有疑问请通过 QQ 群联系服主。
+      </p>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img class="brand-mark" src="assets/img/server-icon.png" width="36" height="36" alt="">
+        <div>LINAL<span style="color:var(--sky-500)">UX</span><small>1.16.5 纯净粘液生存</small></div>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <b>服务器</b>
+          <a href="index.html#join">如何加入</a>
+          <a href="index.html#features">特色</a>
+          <a href="rules.html">玩家行为规范</a>
+        </div>
+        <div class="footer-col">
+          <b>客户端</b>
+          <a href="download.html">下载 App</a>
+          <a href="sponsor.html">赞助服务器</a>
+        </div>
+        <div class="footer-col">
+          <b>社区</b>
+          <a href="index.html#community">QQ 群 755616372</a>
+        </div>
+        <div class="footer-col">
+          <b>地址</b>
+          <a href="#" data-copy="Linalux.nalxer.top">Linalux.nalxer.top</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-note">
+      © 2026 Linalux · Minecraft 1.16.5 纯净粘液生存 · 服务器规则最终解释权归服主 Linux582021 所有<br>
+      本站与 Mojang Studios / Microsoft 无隶属关系。
+    </p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);z-index:80;padding:11px 20px;border-radius:12px;background:#0d2a3d;color:#fff;font-size:14px;font-weight:600;box-shadow:0 20px 40px -20px rgba(13,42,61,.8);opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease"></div>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
