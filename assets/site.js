@@ -140,11 +140,22 @@
       .map(function (a) { return document.querySelector(a.getAttribute('href')); })
       .filter(Boolean);
 
+    var tocBox = document.querySelector('.toc');
+
+    function keepActiveVisible(a) {
+      if (!tocBox || tocBox.scrollWidth <= tocBox.clientWidth + 4) return;
+      var target = a.offsetLeft - (tocBox.clientWidth - a.offsetWidth) / 2;
+      if (target < 0) target = 0;
+      tocBox.scrollTo({ left: target, behavior: 'smooth' });
+    }
+
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
         tocLinks.forEach(function (a) {
-          a.classList.toggle('is-current', a.getAttribute('href') === '#' + entry.target.id);
+          var on = a.getAttribute('href') === '#' + entry.target.id;
+          a.classList.toggle('is-current', on);
+          if (on) keepActiveVisible(a);
         });
       });
     }, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
