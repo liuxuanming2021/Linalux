@@ -262,6 +262,10 @@
 .cta-card h3{font-size:20px;font-weight:820;margin:8px 0 6px}
 .cta-card p{font-size:14px;color:var(--muted);max-width:30em}
 .cta-card .go{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-weight:800;font-size:14px;color:var(--sky-700)}
+.cta-card .go{flex-wrap:wrap}
+.cta-card .go a{color:inherit;text-decoration:none}
+.cta-card .go a:hover{text-decoration:underline}
+.cta-card .go .dot{opacity:.4;font-weight:600}
 .cta-card.tint{
   background:
     radial-gradient(80% 120% at 100% 0%,rgba(85,198,242,.28),rgba(85,198,242,0) 62%),
