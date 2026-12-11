@@ -8,8 +8,8 @@
 <title>下载 App · Linalux</title>
 <link rel="icon" type="image/png" sizes="64x64" href="assets/img/server-icon.png">
 <link rel="apple-touch-icon" href="assets/img/icon-192.png">
-<link rel="stylesheet" href="assets/site.css?v=261389">
-<link rel="stylesheet" href="assets/v3.css?v=261389">
+<link rel="stylesheet" href="assets/site.css?v=261390">
+<link rel="stylesheet" href="assets/v3.css?v=261390">
 <link rel="canonical" href="https://Nalxer.top/download.html">
 <meta property="og:url" content="https://Nalxer.top/download.html">
 <meta property="og:site_name" content="Linalux">
@@ -53,7 +53,7 @@
 
       <div class="notice">
         <span class="ic" aria-hidden="true">🆕</span>
-        <span><b>v26.13.89 更新</b>：修好了「服务器一重启，App 就掉登录并提示版本过低」——重启后先放行登录、再按每个请求自带的版本号判断，只有真低于 26.13.80 才会被拦；配套服务端 LinuxAPP 26.13.85。本轮还加了：<b>线上商店</b>（点券 / 金币直接买补签卡、自动签到卡、双倍签到卡、血量上限、假人名额、队伍人数、粘液科技全解锁）；底部改为「我的 · 社交 · 线上商店 · 头衔 · 更多」，股市与排行榜收进商店；补签按钮挪到签到左边；签到权益与限时头衔显示剩余时间。</span>
+        <span><b>v26.13.90 更新</b>：修好了 26.13.89 登录报「连不上」——自定义请求头被服务端跨域白名单挡掉，浏览器把登录请求整条拦了；现已改用白名单内的头上报版本。上一版修的「重启后掉登录 / 误判旧版」也在其中：先放行登录、再按请求自带版本判断，只有真低于 26.13.80 才会被拦。配套服务端 LinuxAPP 26.13.86。——重启后先放行登录、再按每个请求自带的版本号判断，只有真低于 26.13.80 才会被拦；配套服务端 LinuxAPP 26.13.85。本轮还加了：<b>线上商店</b>（点券 / 金币直接买补签卡、自动签到卡、双倍签到卡、血量上限、假人名额、队伍人数、粘液科技全解锁）；底部改为「我的 · 社交 · 线上商店 · 头衔 · 更多」，股市与排行榜收进商店；补签按钮挪到签到左边；签到权益与限时头衔显示剩余时间。</span>
       </div>
 
       <div class="notice">
@@ -66,43 +66,44 @@
         <article class="dl-card reveal">
           <div class="dl-os"><span class="ic" aria-hidden="true">🤖</span>Android<span class="dl-badge">APK</span></div>
           <h3>Android 版</h3>
-          <div class="dl-file">download/Linalux-26.13.89-android.apk?v=261389</div>
-          <div class="dl-meta"><span><b>4.0 MB</b></span><span><b>v26.13.89</b></span><span>直接安装</span></div>
+          <div class="dl-file">download/Linalux-26.13.90-android.apk?v=261390</div>
+          <div class="dl-meta"><span><b>4.0 MB</b></span><span><b>v26.13.90</b></span><span>直接安装</span></div>
           <p>下载后允许「安装未知来源应用」即可安装，不需要 Google Play。</p>
         <span><b>v26.13.78 更新</b>：签到页的<b>自动签到 / 双倍奖励</b>权益会显示还剩多久，不再只有开关状态；签到、商店、补签弹层里的按钮尺寸统一（一样高一样宽），不再一大一小；商店的购买记录改为以 <code>shop-buys.yml</code> 为准，重启或重装插件后限购次数不会丢。</span>
+        <span><b>v26.13.90 更新</b>：修好了 26.13.89 登录报「连不上 /api/login」——新版给请求加了个自定义头，服务端跨域白名单里没有，浏览器把登录请求拦掉了；现在网页端改用白名单里的 <code>X-Client</code> 上报版本，服务端 26.13.86 也补上了这个头。</span>
         <span><b>v26.13.89 更新</b>：修掉了「服务器一重启，App 就掉登录并提示版本过低」——以前重启后服务端记不住每个 App 的版本，新版也会被当成旧版（426）踢下线；现在先放行登录，每个请求再按自带来的版本号判断，只有真低于 26.13.80 才会被拦。配套服务端 LinuxAPP 26.13.85。</span>
         <span><b>v26.13.88 更新</b>：修好了「切到后台再回来会提示没有管理权限」——以前 App 每次回到前台都会顺带拉一次管理员名单，普通玩家自然被服务器拒绝（403 没有管理权限），现在只有真有管理权限的账号才会拉。版本闸门继续有效：低于 26.13.80 的旧版仍然会被提示升级并拒绝登录。</span>
           <ul>
             <li>支持主流的 Android 版本</li>
             <li>覆盖安装即可升级</li>
           </ul>
-          <a class="btn btn-primary" href="download/Linalux-26.13.89-android.apk?v=261389" download>下载 APK</a>
+          <a class="btn btn-primary" href="download/Linalux-26.13.90-android.apk?v=261390" download>下载 APK</a>
         </article>
 
         <article class="dl-card reveal d1">
           <div class="dl-os"><span class="ic" aria-hidden="true">🍎</span>iOS<span class="dl-badge">iOS 13+</span></div>
           <h3>iOS 原生版</h3>
-          <div class="dl-file">download/LinuxAPP-26.13.89-ios-native-unsigned.ipa?v=261389</div>
-          <div class="dl-meta"><span><b>3.5 MB</b></span><span><b>v26.13.89</b></span><span>需要 <b>iOS 13 及以上</b></span></div>
+          <div class="dl-file">download/LinuxAPP-26.13.90-ios-native-unsigned.ipa?v=261390</div>
+          <div class="dl-meta"><span><b>3.5 MB</b></span><span><b>v26.13.90</b></span><span>需要 <b>iOS 13 及以上</b></span></div>
           <p>原生实现，界面与动画最完整。<b>iOS 13 及以上只提供这一个版本</b>，不再发布网页版。</p>
           <ul>
             <li>iOS 13 / 14 / 15 / 16 / 17+</li>
             <li>未签名 IPA，需自备签名方式</li>
           </ul>
-          <a class="btn btn-primary" href="download/LinuxAPP-26.13.89-ios-native-unsigned.ipa?v=261389" download>下载 IPA</a>
+          <a class="btn btn-primary" href="download/LinuxAPP-26.13.90-ios-native-unsigned.ipa?v=261390" download>下载 IPA</a>
         </article>
 
         <article class="dl-card reveal d2">
           <div class="dl-os"><span class="ic" aria-hidden="true">🍏</span>iOS<span class="dl-badge warm">iOS 12 及以下</span></div>
           <h3>iOS 兼容版</h3>
-          <div class="dl-file">download/Linalux-26.13.89-ios12-unsigned.ipa?v=261389</div>
-          <div class="dl-meta"><span><b>16.0 MB</b></span><span><b>v26.13.89</b></span><span><b>iOS 12 及更低版本</b></span></div>
+          <div class="dl-file">download/Linalux-26.13.90-ios12-unsigned.ipa?v=261390</div>
+          <div class="dl-meta"><span><b>16.0 MB</b></span><span><b>v26.13.90</b></span><span><b>iOS 12 及更低版本</b></span></div>
           <p>给老设备准备的兼容包，体积更大，功能与原生版一致。</p>
           <ul>
             <li>iOS 12 及以下（含旧机型）</li>
             <li>iOS 13+ 请下载上面的原生版</li>
           </ul>
-          <a class="btn btn-ghost" href="download/Linalux-26.13.89-ios12-unsigned.ipa?v=261389" download>下载兼容版</a>
+          <a class="btn btn-ghost" href="download/Linalux-26.13.90-ios12-unsigned.ipa?v=261390" download>下载兼容版</a>
         </article>
 
       </div>
@@ -213,9 +214,11 @@
 <button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/site.js?v=261389" defer></script>
+<script src="assets/site.js?v=261390" defer></script>
 </body>
 </html>
 <!-- v261388 -->
 
 <!-- v261389 -->
+
+<!-- v261390 -->
